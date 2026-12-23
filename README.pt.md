@@ -1,3 +1,5 @@
+> **Mudou de endereço.** Use [mcp-dir/google_ads-mcp](https://github.com/mcp-dir/google_ads-mcp) (`https://api.mcp.ai/p_google_ads`).
+
 # MCP for Google Ads
 
 ### As suas contas do Google Ads dentro do Claude, ChatGPT e agentes de IA, com login do Google

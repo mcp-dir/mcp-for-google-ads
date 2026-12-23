@@ -4,7 +4,6 @@ name: Publish to MCP Registry
 # com GitHub OIDC: o namespace io.github.mcp-dir/* é autorizado pela própria
 # org, sem token pessoal. Roda a cada release publicada ou à mão.
 on:
-  release: { types: [published] }
   workflow_dispatch:
 
 permissions:
@@ -21,5 +20,5 @@ jobs:
           curl -sSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
       - name: Login (GitHub OIDC)
         run: ./mcp-publisher login github-oidc
-      - name: Publish
-        run: ./mcp-publisher publish
+      - name: Mark as deprecated
+        run: ./mcp-publisher status --status deprecated --all-versions --message "Moved to io.github.mcp-dir/google_ads-mcp" io.github.mcp-dir/mcp-for-google-ads
