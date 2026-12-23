@@ -21,4 +21,4 @@ jobs:
       - name: Login (GitHub OIDC)
         run: ./mcp-publisher login github-oidc
       - name: Mark as deprecated
-        run: ./mcp-publisher status --status deprecated --all-versions --message "Moved to io.github.mcp-dir/google_ads-mcp" io.github.mcp-dir/mcp-for-google-ads
+        run: echo y | ./mcp-publisher status --status deprecated --all-versions --message "Moved to io.github.mcp-dir/google_ads-mcp" io.github.mcp-dir/mcp-for-google-ads
